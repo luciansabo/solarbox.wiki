@@ -1,0 +1,1 @@
+![voltage divider](https://www.dropbox.com/s/2ledzi3jqyq2yyk/voltage-divider.png?raw=1)
